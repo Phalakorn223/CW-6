@@ -1,0 +1,154 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+header {
+    background-color: cyan;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    background-color: rgb(57, 54, 54);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+nav div a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    
+}
+
+nav div a:hover {
+    background-color: cyan;
+    color: black;
+    border-radius: 5px;
+}
+
+div button {
+    background-color: #08CB00;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+div input {
+    border-radius: 5px;
+    border: none;
+    padding: 5px 25px;
+}
+
+.container {
+    display: flex;
+}
+
+main {
+    flex: 1;
+    padding: 20px 10px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+}
+
+thead, tfoot {
+    background-color: grey;
+    color: white;
+}
+
+tr td {
+    font-weight: bold;
+    border: 1px solid black;
+    padding: 8px 20px;
+}
+
+footer {
+    background-color: grey;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+aside {
+    width: 250px;
+    background-color: lightgrey;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+aside a {
+    background-color: rgb(57, 54, 54);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
+    margin-top: 13px;
+    border-radius: 5px;
+}
+
+aside a:hover {
+    background-color: cyan;
+    color: black;
+}
+
+.images {
+    display: flex;
+    justify-content: space-between;
+    width: 700px;
+}
+
+div img {
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+form input {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    width: 40%;
+    margin: 10px 0;
+}
+
+div .register {
+    background-color: #08CB00;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 10px;
+    width: 43%;
+    margin-bottom: 2px;
+    cursor: pointer;
+    display: flex;
+}
+
+div .cancel {
+    background-color: red;
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 10px;
+    width: 43%;
+    cursor: pointer;
+}
